@@ -1,0 +1,9 @@
+{
+  "name": "Quetzal Airways",
+  "description": "Airline booking web application",
+  "repository": "https://github.com/YOUR_USERNAME/quetzal-airways",
+  "logo": "https://www.figma.com/api/mcp/asset/f65995d2-aaa3-48b7-b5b1-86fb0f9a2af8",
+  "keywords": ["node", "express", "airline", "booking"],
+  "image": "heroku/nodejs"
+}
+
